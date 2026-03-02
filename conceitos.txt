@@ -1,0 +1,10 @@
+a)URL- Tem a função de ser um localizador e identificar recursos na web
+
+b)HTTP- Um protocolo utilizado para transferência de dados na web e permite a comunicação entre o navegador e o servidor 
+
+c)TCP- Um protocolo responsável por garantir uma entrega confiável dos pacotes de dados para seu destino 
+
+d)IP- Ele atribui um endereço exclusivo para cada dispositivo conectado a internet e utiliza uma sequencia de números para identificar cada dispositivo 
+
+e)DNS- Ele tem uma função de converter um nome de domínio para um endereço IP correspondente, assim eliminando a necessidade de digitar um
+número IP diretamente
